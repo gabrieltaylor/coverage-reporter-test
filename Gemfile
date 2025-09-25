@@ -66,4 +66,7 @@ group :test do
   
   # Code coverage analysis [https://github.com/simplecov-ruby/simplecov]
   gem "simplecov", require: false
+  
+  # Rails controller testing support [https://github.com/rails/rails-controller-testing]
+  gem "rails-controller-testing"
 end

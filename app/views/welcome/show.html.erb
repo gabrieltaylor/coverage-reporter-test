@@ -1,0 +1,6 @@
+<h1><%= @greeting %></h1>
+<p><%= @personalized_message %></p>
+<% if @user_id.present? %>
+  <p>User ID: <%= @user_id %></p>
+<% end %>
+<p><%= link_to "Back to Index", welcome_index_path %></p>
